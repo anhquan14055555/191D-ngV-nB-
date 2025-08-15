@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo giá Cải tạo và Sửa chữa Nhà ở - Dương Văn Bé</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" xintegrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .invoice-container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .invoice-header {
+            background: linear-gradient(135deg, #1d4ed8 0%, #4f46e5 100%);
+            color: white;
+            padding: 2rem 2.5rem;
+        }
+        .invoice-body {
+            padding: 2.5rem;
+        }
+        .section-title {
+            background-color: #fef08a; /* Yellow-200 */
+        }
+        .total-title {
+            background-color: #ef4444; /* Red-500 */
+            color: white;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+            }
+            .invoice-container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+                border-radius: 0;
+            }
+            .no-print {
+                display: none;
+            }
+            .invoice-header {
+                background: #2d3748 !important;
+                -webkit-print-color-adjust: exact; 
+                color-adjust: exact;
+            }
+            .section-title {
+                 background-color: #fef08a !important;
+                 -webkit-print-color-adjust: exact; 
+                 color-adjust: exact;
+            }
+            .total-title {
+                 background-color: #ef4444 !important;
+                 -webkit-print-color-adjust: exact; 
+                 color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invoice-container">
+        <!-- HEADER -->
+        <div class="invoice-header">
+            <h1 class="text-4xl font-extrabold tracking-tight text-center">BÁO GIÁ CẢI TẠO VÀ SỬA CHỮA NHÀ Ở</h1>
+            <div class="mt-8 border-t border-blue-400 pt-6 grid grid-cols-2 gap-6 text-sm">
+                <div>
+                    <p><strong class="font-semibold">Dự án:</strong> Cải tạo nhà ở dân dụng</p>
+                    <p><strong class="font-semibold">Địa điểm:</strong> Ngõ 198/12 Dương Văn Bé</p>
+                </div>
+                <div class="text-right">
+                    <p><strong class="font-semibold">Kính gửi:</strong> Anh Oanh</p>
+                    <p><strong class="font-semibold">Ngày báo giá:</strong> 15/08/2025</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="invoice-body">
+            <p class="mb-6 text-gray-600 italic">
+                Lời đầu tiên, chúng tôi xin chân thành cảm ơn Quý khách đã tin tưởng. Dựa trên kết quả khảo sát thực tế tại công trình, chúng tôi xin gửi đến Quý khách bảng báo giá chi tiết cho các hạng mục thi công như sau:
+            </p>
+
+            <!-- DETAILED BREAKDOWN -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-100 text-xs text-gray-600 uppercase tracking-wider">
+                        <tr>
+                            <th class="p-3 font-semibold text-center border">STT</th>
+                            <th class="p-3 font-semibold border">Hạng mục công việc</th>
+                            <th class="p-3 font-semibold text-center border">Đơn vị</th>
+                            <th class="p-3 font-semibold text-center border">Khối lượng</th>
+                            <th class="p-3 font-semibold text-right border">Đơn giá (VNĐ)</th>
+                            <th class="p-3 font-semibold text-right border">Thành tiền (VNĐ)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- TẦNG 1 -->
+                        <tr class="section-title">
+                            <td class="p-2 border font-bold text-center">A</td>
+                            <td colspan="5" class="p-2 border font-bold">HẠNG MỤC TẦNG 1</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Phá dỡ nâng cửa đi phòng 1 đi vào, lên cao 2,2m (tường 40cm)<br><span class="text-xs italic text-gray-500">Vá lại tường phá (K bao gồm v/c phế thải) (Phá 500k, trát lại 700k)</span></td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,200,000</td>
+                            <td class="p-2 text-right border font-semibold">1,200,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Phá mở rộng cửa sân thông với sân WC (2,3mrộng 2,4mcao có trụ)<br><span class="text-xs italic text-gray-500">Cảm lại cạnh cửa (Phá 1tr, cảm lại cạnh cửa 1tr)</span></td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">2,000,000</td>
+                            <td class="p-2 text-right border font-semibold">2,000,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Xây trát tường 10 phía sau (2,3mr x 2,3mc)</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">5.5</td>
+                            <td class="p-2 text-right border">300,000</td>
+                            <td class="p-2 text-right border font-semibold">1,650,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Phá bức tường phía trước và bức tường phía sau WC<br><span class="text-xs italic text-gray-500">(2m x 2,1mcao) x 2 + (1,3 x 2,1) V/c phế thải ra sân trước</span></td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">11</td>
+                            <td class="p-2 text-right border">150,000</td>
+                            <td class="p-2 text-right border font-semibold">1,650,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Xây lại 2 bức WC</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">11</td>
+                            <td class="p-2 text-right border">300,000</td>
+                            <td class="p-2 text-right border font-semibold">3,300,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Cấy văng, đổ mái vệ sinh và sân (để lại ô thoáng 1mx1m)<br><span class="text-xs italic text-gray-500">(2,5 x 3,8) - (1 x 1) (bao gồm cả cốt pha)</span></td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">4,500,000</td>
+                            <td class="p-2 text-right border font-semibold">4,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Dóc 2 bức WC cũ (1,3 x 2,1 x 2)</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,000,000</td>
+                            <td class="p-2 text-right border font-semibold">1,000,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Đục 1 lớp gạch WC để lát lại 3,12m2 (K đục nền phía dưới)</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border"></td>
+                            <td class="p-2 text-right border font-semibold"></td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Dóc phòng ở giữa (2,2 + 3,2) x 2,3mcao x 2 - cửa 0,8 x 2,2<br><span class="text-xs italic text-gray-500">Dóc ra trát lại = 22m2 (Dóc 70k, trát lại 100k)</span></td>
+                            <td class="p-2 text-center border">m²</td>
+                            <td class="p-2 text-center border">22</td>
+                            <td class="p-2 text-right border">170,000</td>
+                            <td class="p-2 text-right border font-semibold">3,740,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Trát lại trần 2,2 x 3,2</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">7</td>
+                            <td class="p-2 text-right border">200,000</td>
+                            <td class="p-2 text-right border font-semibold">1,400,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Lát nền WC</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,000,000</td>
+                            <td class="p-2 text-right border font-semibold">1,000,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Ốp lại tường WC</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">15</td>
+                            <td class="p-2 text-right border">150,000</td>
+                            <td class="p-2 text-right border font-semibold">2,250,000</td>
+                        </tr>
+
+                        <!-- TẦNG 2 -->
+                        <tr class="section-title">
+                            <td class="p-2 border font-bold text-center">B</td>
+                            <td colspan="5" class="p-2 border font-bold">HẠNG MỤC TẦNG 2</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Khoan cấy thép, gia công cốt thép, ghép cốt pha, đổ bê tông<br><span class="text-xs italic text-gray-500">Cơi nới sàn WC tầng 2 ra 70cm (3,5md) và hoàn thiện</span></td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">4,500,000</td>
+                            <td class="p-2 text-right border font-semibold">4,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Phá bức tường WC cũ (2,2mr x 2,1mc) và v/c xuống T1</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,200,000</td>
+                            <td class="p-2 text-right border font-semibold">1,200,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Xây lại bức tường mới sau khi cơi nới</td>
+                            <td class="p-2 text-center border">m²</td>
+                            <td class="p-2 text-center border">5</td>
+                            <td class="p-2 text-right border">500,000</td>
+                            <td class="p-2 text-right border font-semibold">2,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Đổ mái trần WC T2 (bao gồm cốt pha)</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">5,000,000</td>
+                            <td class="p-2 text-right border font-semibold">5,000,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Dóc tường WC (0,7 x 2 x 2,1 + 3,5) x 2,5 - cửa<br><span class="text-xs italic text-gray-500">V/c phế thải xuống T1</span></td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">14.5</td>
+                            <td class="p-2 text-right border">100,000</td>
+                            <td class="p-2 text-right border font-semibold">1,450,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Đục nền WC và v/c phế thải xuống T1</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,500,000</td>
+                            <td class="p-2 text-right border font-semibold">1,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Nhân công quét lăn chống thấm 2-3 lớp toàn bộ sàn và chân tường WC</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,500,000</td>
+                            <td class="p-2 text-right border font-semibold">1,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Ốp lại tường WC (1,4mr + 3,5md) x 2 x 2,4mc - cửa</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">22</td>
+                            <td class="p-2 text-right border">170,000</td>
+                            <td class="p-2 text-right border font-semibold">3,740,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Tôn nền và lát lại WC</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,000,000</td>
+                            <td class="p-2 text-right border font-semibold">1,000,000</td>
+                        </tr>
+
+                        <!-- TẦNG 3 -->
+                        <tr class="section-title">
+                            <td class="p-2 border font-bold text-center">C</td>
+                            <td colspan="5" class="p-2 border font-bold">HẠNG MỤC TẦNG 3</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Xây mới WC (1,4 x 2 + 3,5) x 2,4</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">15</td>
+                            <td class="p-2 text-right border">500,000</td>
+                            <td class="p-2 text-right border font-semibold">7,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Nhân công quét lăn chống thấm 2-3 lớp toàn bộ sàn và chân tường WC</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,500,000</td>
+                            <td class="p-2 text-right border font-semibold">1,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Ốp tường WC (= T2)</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">22</td>
+                            <td class="p-2 text-right border">170,000</td>
+                            <td class="p-2 text-right border font-semibold">3,740,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Tôn nền và lát nền</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,000,000</td>
+                            <td class="p-2 text-right border font-semibold">1,000,000</td>
+                        </tr>
+
+                        <!-- TẦNG 4 -->
+                        <tr class="section-title">
+                            <td class="p-2 border font-bold text-center">D</td>
+                            <td colspan="5" class="p-2 border font-bold">HẠNG MỤC TẦNG 4</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Đục tường mở ô cửa sổ mới phía sau (Rộng 0,9m x Cao 1,3m)<br><span class="text-xs italic text-gray-500">Trát lại hoàn thiện và v/c phế thải xuống T1</span></td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,300,000</td>
+                            <td class="p-2 text-right border font-semibold">1,300,000</td>
+                        </tr>
+                        
+                        <!-- CỔNG VÀ SÂN -->
+                        <tr class="section-title">
+                            <td class="p-2 border font-bold text-center">E</td>
+                            <td colspan="5" class="p-2 border font-bold">HẠNG MỤC CỔNG VÀ SÂN PHÍA TRƯỚC</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Nhân công nâng cổng lên + sơn lại</td>
+                            <td class="p-2 text-center border"></td>
+                            <td class="p-2 text-center border"></td>
+                            <td class="p-2 text-right border"></td>
+                            <td class="p-2 text-right border font-semibold">-</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Đục bỏ văng phía trước cửa phòng khách + trát lại chỗ đục</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,500,000</td>
+                            <td class="p-2 text-right border font-semibold">1,500,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Ốp gạch 2 bên + mặt tiền</td>
+                            <td class="p-2 text-center border">m2</td>
+                            <td class="p-2 text-center border">8</td>
+                            <td class="p-2 text-right border">200,000</td>
+                            <td class="p-2 text-right border font-semibold">1,600,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Nhân công nâng mái tôn</td>
+                            <td class="p-2 text-center border"></td>
+                            <td class="p-2 text-center border"></td>
+                            <td class="p-2 text-right border"></td>
+                            <td class="p-2 text-right border font-semibold">-</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Hút bể phốt</td>
+                            <td class="p-2 text-center border">tt</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">2,000,000</td>
+                            <td class="p-2 text-right border font-semibold">2,000,000</td>
+                        </tr>
+                        <tr>
+                            <td class="p-2 border text-center"></td>
+                            <td class="p-2 border">Tháo thiết bị 3 phòng WC</td>
+                            <td class="p-2 text-center border">cv</td>
+                            <td class="p-2 text-center border">1</td>
+                            <td class="p-2 text-right border">1,000,000</td>
+                            <td class="p-2 text-right border font-semibold">1,000,000</td>
+                        </tr>
+
+                    </tbody>
+                    <tfoot>
+                        <tr class="total-title font-bold">
+                            <td colspan="5" class="p-3 text-center border text-lg">TỔNG CỘNG CHI PHÍ DỰ KIẾN</td>
+                            <td class="p-3 text-right border text-lg">67,220,000</td>
+                        </tr>
+                        <tr>
+                            <td colspan="6" class="p-2 text-right italic text-gray-600 border">Bằng chữ:</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- NOTES -->
+            <div class="notes mt-10 pt-6 border-t border-gray-200">
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Ghi Chú Quan Trọng</h3>
+                <ul class="list-none space-y-3 text-sm text-gray-600">
+                    <li class="flex items-start"><i class="fas fa-hard-hat text-yellow-500 mt-1 mr-2"></i><span>Báo giá trên chủ yếu là chi phí **Nhân công** thi công.</span></li>
+                    <li class="flex items-start"><i class="fas fa-truck text-blue-500 mt-1 mr-2"></i><span>Phần vật tư (sắt thép, gạch, cát, xi măng, gạch ốp lát, thiết bị vệ sinh, cửa, sơn...) do chủ nhà tự chọn và mua.</span></li>
+                    <li class="flex items-start"><i class="fas fa-money-check-alt text-green-500 mt-1 mr-2"></i><span>Nếu bên thi công mua hộ, chủ nhà sẽ thanh toán theo hóa đơn trong ngày.</span></li>
+                    <li class="flex items-start"><i class="fas fa-ruler-combined text-purple-500 mt-1 mr-2"></i><span>Khối lượng trong bảng là tạm tính dựa trên ghi chép, sẽ được đo đạc và xác nhận lại chính xác tại công trình.</span></li>
+                </ul>
+                <p class="mt-4 text-gray-600">Hy vọng bản báo giá này đã rõ ràng và giúp chủ nhà dễ hình dung hơn.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRINT BUTTON -->
+    <div class="text-center my-8 no-print">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-transform transform hover:scale-105">
+            <i class="fas fa-print mr-2"></i> In hoặc Lưu PDF
+        </button>
+    </div>
+
+</body>
+</html>
